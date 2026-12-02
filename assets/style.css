@@ -124,8 +124,6 @@ body.is-locked { overflow: hidden; }
   font-size: clamp(5rem, 2rem + 16vw, 17rem); color: var(--wm); white-space: nowrap;
 }
 
-/* ===== Draft label ===== */
-.draft-bar { background: var(--black-1); color: var(--gold); font-size: 11px; text-align: center; padding: 6px var(--gutter); letter-spacing: 0.1em; border-bottom: 1px solid rgba(183, 154, 91, 0.35); }
 
 /* ===== Buttons（細い枠、ホバーで深い赤が満ちる） ===== */
 .btn {
@@ -466,7 +464,6 @@ body.is-locked { overflow: hidden; }
 .areas strong { font-family: var(--serif); font-weight: 400; font-size: var(--fs-lg); letter-spacing: 0.1em; }
 .areas span { font-size: var(--fs-xs); color: var(--text-sub); line-height: 1.8; }
 
-.design-note { display: inline-block; font-size: var(--fs-xs); border: 1px dashed var(--accent-text); color: var(--accent-text); padding: 0.4em 1em; margin-bottom: var(--sp-4); }
 .steps { counter-reset: st; display: grid; }
 .steps li { position: relative; padding: 0 0 var(--sp-3) 3.5rem; }
 .steps li::before { counter-increment: st; content: counter(st, decimal-leading-zero); position: absolute; left: 0; top: 0; font: 300 1.3rem/1.5 var(--serif-en); color: var(--accent-text); }
@@ -660,3 +657,9 @@ mark.marker.is-in, .no-anim mark.marker { background-size: 100% 100%; }
 .plan-badge-open{border-color:var(--red);color:var(--red)}
 .plan-cta{margin-top:var(--sp-2)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start}
+.course-fold{margin:var(--sp-3) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1em 0}
+.course-fold summary{cursor:pointer;font-family:var(--serif);letter-spacing:.08em}
+.founder-row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:var(--sp-3);align-items:center;margin-top:var(--sp-4)}
+.founder-row img{width:120px;height:150px;object-fit:cover}
+@media(max-width:600px){.founder-row{grid-template-columns:90px minmax(0,1fr);gap:16px}.founder-row img{width:90px;height:112px}}
+.is-light .chips li{border-color:var(--line);color:#333}
