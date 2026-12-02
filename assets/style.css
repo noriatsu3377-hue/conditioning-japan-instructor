@@ -644,3 +644,15 @@ mark.marker.is-in, .no-anim mark.marker { background-size: 100% 100%; }
 .is-light .benefit-grid .status-note, .is-light .course-no { color: var(--red); } .is-light .benefit-grid li { border-top-color: var(--red); }
 @media (max-width: 600px) { .hero-photo-bg { background: linear-gradient(180deg, rgba(5,5,5,.8), rgba(5,5,5,.9)), url("img/hero-bg.jpg") 42% 0 / cover no-repeat, var(--black-1); } }
 .photo-note-band { background: #fff; } .photo-note-band .photo-note { color: #555; margin: 0 auto; }
+.course-names { list-style: none; padding: 0; margin: var(--sp-2) 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); border-top: 1px solid var(--line); }
+.course-names li { padding: 0.7em 0; border-bottom: 1px solid var(--line); font-size: var(--fs-sm); }
+.course-names .course-no { margin-right: 0.8em; }
+.final .photo-note { margin-top: var(--sp-3); padding: 0; }
+.stats { list-style: none; padding: 0; margin: var(--sp-3) 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-2); }
+.stats li { border-top: 1px solid var(--gold); padding-top: 0.8em; }
+.stats strong { display: block; font-family: var(--serif); font-weight: 400; font-size: clamp(1.8rem, 1.3rem + 2vw, 2.8rem); color: var(--gold); line-height: 1.2; }
+.stats span { font-size: var(--fs-xs); color: var(--text-sub); }
+.price-box { border: 1px solid var(--line); padding: var(--sp-3); margin: var(--sp-3) 0; }
+.price-main { font-family: var(--serif); font-size: clamp(1.8rem, 1.3rem + 2vw, 2.6rem); margin: 0 0 0.3em; }
+.cycle-figure { margin-top: var(--sp-3); }
+@media (max-width: 600px) { .stats strong { font-size: 1.5rem; white-space: nowrap; } .stats { gap: 0.8em; } }
