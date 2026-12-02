@@ -41,7 +41,7 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) hide
 // スクロールに合わせて、各パートの見出し・本文・カードをふわっと表示する
 (function () {
   if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  var targets = document.querySelectorAll("main .section .eyebrow, main .section .h2, main .section .lead, main .section .issues li, main .section .roles li, main .section .benefit-grid li, main .section .edu-list li, main .section .areas li, main .section .faq details, main .section .photo, main .cycle-figure, main .section .prose");
+  var targets = document.querySelectorAll("main .section .eyebrow, main .section .h2, main .section .lead, main .section .issues li, main .section .roles li, main .section .benefit-grid li, main .section .edu-list li, main .section .areas li, main .section .faq details, main .section .photo, main .cycle-figure, main .section .statement, main .section .pain-box, main .section .ba-list li, main .section .mini-list li, main .section .chips, main .section .checklist li");
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } });
   }, { rootMargin: "0px 0px -8% 0px" });
@@ -52,3 +52,21 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) hide
     io.observe(el);
   });
 })();
+
+// 読み進め具合のバー（07）と、大事な言葉のマーカー（08）
+(function () {
+  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var marks = document.querySelectorAll("mark.marker");
+  if (reduce || !("IntersectionObserver" in window)) { marks.forEach(function (m) { m.classList.add("is-in"); }); return; }
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } }); }, { rootMargin: "0px 0px -15% 0px" });
+  marks.forEach(function (m) { io.observe(m); });
+  var bar = document.querySelector("[data-progress]");
+  if (!bar) return;
+  var tick = false;
+  var update = function () { var h = document.documentElement.scrollHeight - innerHeight; bar.style.transform = "scaleX(" + (h > 0 ? Math.min(1, scrollY / h) : 0) + ")"; tick = false; };
+  addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(update); } }, { passive: true });
+  update();
+})();
+
+// 印刷時はよくある質問をすべて開く
+addEventListener("beforeprint", function () { document.querySelectorAll(".faq details").forEach(function (d) { d.open = true; }); });
