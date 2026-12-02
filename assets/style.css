@@ -656,3 +656,12 @@ mark.marker.is-in, .no-anim mark.marker { background-size: 100% 100%; }
 .price-main { font-family: var(--serif); font-size: clamp(1.8rem, 1.3rem + 2vw, 2.6rem); margin: 0 0 0.3em; }
 .cycle-figure { margin-top: var(--sp-3); }
 @media (max-width: 600px) { .stats strong { font-size: 1.5rem; white-space: nowrap; } .stats { gap: 0.8em; } }
+.plan-grid{display:grid;gap:var(--sp-3);grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin:var(--sp-3) 0}
+.plan{border:1px solid var(--line);padding:var(--sp-3);background:#fff}
+.plan-free{border-top:4px solid var(--red)}.plan-paid{border-top:4px solid #999}
+.plan h3{font-size:var(--fs-h3);margin:.2em 0}
+.plan-price{font-family:var(--serif);font-size:1.4rem;margin:.2em 0 .6em}
+.plan-badge{display:inline-block;font-size:var(--fs-xs);letter-spacing:.1em;border:1px solid #999;color:#555;padding:.2em .8em;margin:0}
+.plan-badge-open{border-color:var(--red);color:var(--red)}
+.plan-cta{margin-top:var(--sp-2)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start}
