@@ -37,3 +37,18 @@ hideClosedApply();
 setInterval(hideClosedApply, 60000);
 addEventListener("pageshow", hideClosedApply);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) hideClosedApply(); });
+
+// スクロールに合わせて、各パートの見出し・本文・カードをふわっと表示する
+(function () {
+  if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var targets = document.querySelectorAll("main .section .eyebrow, main .section .h2, main .section .lead, main .section .issues li, main .section .roles li, main .section .benefit-grid li, main .section .edu-list li, main .section .areas li, main .section .faq details, main .section .photo, main .cycle-figure, main .section .prose");
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  targets.forEach(function (el) {
+    var sib = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
+    el.classList.add("fade-up");
+    el.style.transitionDelay = Math.min(sib, 5) * 80 + "ms";
+    io.observe(el);
+  });
+})();
