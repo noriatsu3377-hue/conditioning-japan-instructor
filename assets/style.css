@@ -126,11 +126,6 @@ body.is-locked { overflow: hidden; }
 
 /* ===== Draft label ===== */
 .draft-bar { background: var(--black-1); color: var(--gold); font-size: 11px; text-align: center; padding: 6px var(--gutter); letter-spacing: 0.1em; border-bottom: 1px solid rgba(183, 154, 91, 0.35); }
-.is-draft [data-draft]::after {
-  content: "原稿案"; display: inline-block; margin-left: 0.9em; vertical-align: middle;
-  font: 400 10px/1 var(--sans); letter-spacing: 0.12em; padding: 4px 6px;
-  border: 1px dashed var(--accent-text); color: var(--accent-text); background: transparent;
-}
 
 /* ===== Buttons（細い枠、ホバーで深い赤が満ちる） ===== */
 .btn {
