@@ -636,9 +636,6 @@ mark.marker.is-in, .no-anim mark.marker { background-size: 100% 100%; }
 .is-light .benefit-grid .status-note, .is-light .course-no { color: var(--red); } .is-light .benefit-grid li { border-top-color: var(--red); }
 @media (max-width: 600px) { .hero-photo-bg { background: linear-gradient(180deg, rgba(5,5,5,.8), rgba(5,5,5,.9)), url("img/hero-bg.jpg") 42% 0 / cover no-repeat, var(--black-1); } }
 .photo-note-band { background: #fff; } .photo-note-band .photo-note { color: #555; margin: 0 auto; }
-.course-names { list-style: none; padding: 0; margin: var(--sp-2) 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); border-top: 1px solid var(--line); }
-.course-names li { padding: 0.7em 0; border-bottom: 1px solid var(--line); font-size: var(--fs-sm); }
-.course-names .course-no { margin-right: 0.8em; }
 .final .photo-note { margin-top: var(--sp-3); padding: 0; }
 .stats { list-style: none; padding: 0; margin: var(--sp-3) 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-2); }
 .stats li { border-top: 1px solid var(--gold); padding-top: 0.8em; }
@@ -657,9 +654,12 @@ mark.marker.is-in, .no-anim mark.marker { background-size: 100% 100%; }
 .plan-badge-open{border-color:var(--red);color:var(--red)}
 .plan-cta{margin-top:var(--sp-2)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start}
-.course-fold{margin:var(--sp-3) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1em 0}
-.course-fold summary{cursor:pointer;font-family:var(--serif);letter-spacing:.08em}
 .founder-row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:var(--sp-3);align-items:center;margin-top:var(--sp-4)}
 .founder-row img{width:120px;height:150px;object-fit:cover}
 @media(max-width:600px){.founder-row{grid-template-columns:90px minmax(0,1fr);gap:16px}.founder-row img{width:90px;height:112px}}
 .is-light .chips li{border-color:var(--line);color:#333}
+.flow-steps{list-style:none;padding:0;margin:var(--sp-2) 0;display:grid;gap:10px}
+.flow-steps li{display:flex;gap:14px;align-items:baseline;border-bottom:1px solid var(--line);padding:10px 0}
+.flow-steps strong{font-family:var(--serif);color:var(--accent-text);min-width:1.2em}
+.hero-photo-bg .hero-for{color:#fff;opacity:.85;margin:0 0 var(--sp-2)}
+.is-dark .core-grid li{background:rgba(255,255,255,.04)}.is-dark .core-grid p{color:var(--text-sub)}
