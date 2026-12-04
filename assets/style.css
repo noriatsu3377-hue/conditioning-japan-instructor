@@ -672,3 +672,9 @@ mark.marker.is-in, .no-anim mark.marker { background-size: 100% 100%; }
 .hero-photo-bg h1{font-size:min(8.4vw,4.2rem)}
 @media (max-width:600px){.hero-photo-bg h1{font-size:8.4vw}}
 .hero-photo-bg .hero-text{font-size:1.05rem;word-break:keep-all;overflow-wrap:anywhere}
+
+/* 2026-12-04 FV作り直し：はみ出し防止 */
+.hero-copy{max-width:100%;min-width:0}
+.hero-text{white-space:normal;overflow-wrap:anywhere}
+
+@media (max-width:420px){.hero h1{font-size:clamp(22px,6.6vw,28px)}}
