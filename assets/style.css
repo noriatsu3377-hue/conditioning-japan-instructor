@@ -429,9 +429,6 @@ body.is-locked { overflow: hidden; }
 .js .hero-copy > *:nth-child(3) { animation-delay: 0.1s; }
 @keyframes lp-in { from { opacity: 0; transform: translateY(6px); } }
 
-.cta-unset { border: 1px dashed var(--gold); padding: 1em 1.4em; max-width: 30em; }
-.cta-unset-label { font-family: var(--serif); letter-spacing: 0.12em; margin: 0 0 0.3em; }
-.cta-unset-note { font-size: var(--fs-xs); margin: 0; color: var(--text-sub); }
 .mid-cta { margin-top: var(--sp-5); }
 .final-cta { margin: var(--sp-4) 0; }
 .final .btn { width: 100%; max-width: 30em; }
@@ -551,8 +548,6 @@ body:has(.sticky-cta) .lp-footer { padding-bottom: calc(var(--sp-3) + var(--stic
 
 /* 準備中ボタン */
 .btn-disabled { opacity: 0.55; cursor: not-allowed; pointer-events: none; }
-.cta-unset { border: 0; padding: 0; }
-.cta-unset .cta-unset-note { margin-top: 0.6em; }
 .benefit-grid { display: grid; gap: var(--sp-3); grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: var(--sp-3); }
 .benefit-grid li { border-top: 1px solid var(--gold); padding-top: 1em; }
 .benefit-grid .role-en { display:block; }
@@ -812,3 +807,29 @@ section[id],#pro,#courses{scroll-margin-top:80px}
 @media(min-width:900px){#courses .how-cols{grid-template-columns:1fr 2fr}}
 .course-list li{margin:0!important;min-height:0}.course-list li::before,.course-list li::after{content:none!important}
 .related .course-list{display:block;gap:0}
+/* v6 2026-12-05 ベネフィット・折りたたみ */
+.goal-list{margin:var(--sp-2) 0 var(--sp-3);padding-left:1.4em}
+.goal-list li{padding:.35em 0;line-height:1.6}
+.goal-list li span{display:block;font-size:.9rem;opacity:.75}
+#benefit .h3{font-size:1.05rem;margin:var(--sp-3) 0 .4em;color:#8a6d2b}
+details.more{margin-top:var(--sp-2);border:1px solid var(--line)}
+.is-dark details.more{border-color:rgba(255,255,255,.25)}
+details.more>summary{cursor:pointer;padding:.7em 1em;font-weight:700;list-style:none;position:relative;padding-right:2.4em}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::after{content:"＋";position:absolute;right:1em;top:.7em;color:var(--gold)}
+details.more[open]>summary::after{content:"−"}
+details.more>summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+details.more>:not(summary){margin-left:1em;margin-right:1em}
+details.more>:last-child{margin-bottom:1em}
+.entry-card details.more{margin-top:.8em}
+.entry-card p{margin:.2em 0}
+.more-wide{margin-top:var(--sp-3)}
+.terms{list-style:none;padding:0;margin:var(--sp-2) 0;font-size:.92rem}
+.terms li{padding:.25em 0 .25em 1em;position:relative;line-height:1.6}
+.terms li::before{content:"・";position:absolute;left:0}
+.switch-note{background:#fbf7ee}
+.switch-note>summary{font-weight:700}
+#founder .message-lead{font-size:clamp(1.15rem,1rem + .8vw,1.5rem);font-weight:700;line-height:1.6;color:#fff;margin-bottom:.6em}
+details.more .course-list{display:block;gap:0}
+
+#benefit .ba-after{color:var(--text)}#benefit .ba-before{color:var(--text-sub)}#benefit .ba-list li{border-color:var(--line)}
