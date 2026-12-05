@@ -2,21 +2,13 @@
 (function () {
   "use strict";
   try {
-    // 固定CTA：ヒーローのCTAが見えなくなってから、最終CTAが見えるまでの間だけ表示
+    // 固定CTA：PRO membersの申込ボタンを常に表示（高さだけ計測）
     var bar = document.querySelector("[data-sticky-cta]");
     if (bar) {
       var size = function () { document.documentElement.style.setProperty("--sticky-cta-height", bar.offsetHeight + "px"); };
       size();
       if ("ResizeObserver" in window) new ResizeObserver(size).observe(bar);
       else window.addEventListener("resize", size);
-    }
-    var hero = document.querySelector(".hero-cta");
-    var fin = document.querySelector(".final-cta");
-    if (bar && hero && "IntersectionObserver" in window) {
-      var heroVisible = true, finVisible = false;
-      var update = function () { bar.classList.toggle("is-shown", !heroVisible && !finVisible); };
-      new IntersectionObserver(function (e) { heroVisible = e[0].isIntersecting; update(); }).observe(hero);
-      if (fin) new IntersectionObserver(function (e) { finVisible = e[0].isIntersecting; update(); }).observe(fin);
     }
     // クリック計測（GA4設定時のみ）。外部への遷移クリックであり、登録完了ではない。
     document.addEventListener("click", function (e) {
