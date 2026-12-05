@@ -787,3 +787,4 @@ mark.marker.is-in, .no-anim mark.marker { background-size: 100% 100%; }
 @media(max-width:899px){#founder .founder-row{display:block}#founder .founder-row>img{width:100%;max-width:420px;height:auto;margin:0 auto var(--sp-3);display:block;aspect-ratio:4/5;object-fit:cover;object-position:center 30%}}
 @media(max-width:600px){#founder .founder-msg br{display:none}}
 section[id],#pro,#courses{scroll-margin-top:80px}
+.route-table td:nth-child(2){white-space:nowrap}
