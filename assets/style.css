@@ -742,3 +742,4 @@ mark.marker.is-in, .no-anim mark.marker { background-size: 100% 100%; }
 @media(max-width:380px){.lp .h2{font-size:clamp(1.25rem,6.6vw,1.6rem)}}
 .mid-cta .btn,.final .final-cta .btn{white-space:nowrap;font-size:clamp(.85rem,3.8vw,1rem);padding-left:1em;padding-right:1em}
 .is-dark .learn-dl dt{color:var(--gold)}
+.is-dark .view-chips li{background:transparent;color:#fff;border-color:var(--gold)}
