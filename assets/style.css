@@ -788,3 +788,27 @@ mark.marker.is-in, .no-anim mark.marker { background-size: 100% 100%; }
 @media(max-width:600px){#founder .founder-msg br{display:none}}
 section[id],#pro,#courses{scroll-margin-top:80px}
 .route-table td:nth-child(2){white-space:nowrap}
+/* v5 2026-12-05 学習例・学びの入口 */
+.scope-note{border-left:3px solid var(--gold);padding-left:.8em;margin-top:var(--sp-3)}
+.ex-lead,.ex-close{font-size:clamp(1.02rem,.95rem + .4vw,1.2rem);line-height:1.9;font-weight:500}
+.ex-close{margin-top:var(--sp-3);color:#fff}
+.related{margin-top:var(--sp-4,32px);border-top:1px solid rgba(255,255,255,.2);padding-top:var(--sp-3)}
+.related .h3{font-size:1.05rem;color:var(--gold);margin:0 0 .6em}
+.course-list{list-style:none;padding:0;margin:0}
+.course-list li{padding:.7em 0;border-bottom:1px solid rgba(255,255,255,.15);line-height:1.6}
+.c-route{display:block;font-size:.78rem;letter-spacing:.04em;opacity:.7}
+.c-by{display:block;font-size:.82rem;opacity:.7;margin-top:.1em}
+.entry-grid{display:grid;gap:16px;grid-template-columns:1fr;margin:var(--sp-3) 0 var(--sp-2)}
+@media(min-width:960px){.entry-grid{grid-template-columns:repeat(3,1fr)}}
+.entry-card{border:1px solid var(--line);padding:20px 18px;background:#fff}
+.entry-card .h3{font-size:1.1rem;margin:0 0 .5em}
+.entry-label{font-size:.8rem;font-weight:700;color:#8a6d2b;margin:1em 0 .3em}
+.entry-list{margin:0;padding-left:1.3em}
+.entry-list li{padding:.35em 0;line-height:1.55}
+.entry-dl{margin:0}
+.entry-dl dt{font-weight:700;margin-top:.6em;color:#8a6d2b;font-size:.9rem}
+.entry-dl dd{margin:.2em 0 0;line-height:1.55}
+#courses .how-cols{margin-top:var(--sp-2)}
+@media(min-width:900px){#courses .how-cols{grid-template-columns:1fr 2fr}}
+.course-list li{margin:0!important;min-height:0}.course-list li::before,.course-list li::after{content:none!important}
+.related .course-list{display:block;gap:0}
