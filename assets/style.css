@@ -779,3 +779,13 @@ details.more .course-list{display:block;gap:0}
 .free-box{margin-top:var(--sp-4);padding:var(--sp-3);border:1px solid var(--line);background:#fbf7ee}
 .free-box .h3{margin-top:0}
 .free-box .btn{min-height:48px}
+.free-box .btn{white-space:nowrap;padding-inline:1.2em;font-size:clamp(.85rem,3.6vw,1rem)}
+@media (max-width:359px){.free-box .btn{white-space:normal;padding-inline:.9em}}
+
+.about-list{list-style:none;padding:0;margin:var(--sp-3) 0;display:grid;gap:10px}
+.about-list li{border:1px solid var(--line);padding:.8em 1em;display:flex;flex-direction:column;gap:.2em}
+.about-list li span{color:var(--text-sub);font-size:.92rem}
+.pain-list{list-style:none;padding:0;margin:var(--sp-2) 0;display:grid;gap:10px}
+.pain-list li{border-left:2px solid var(--gold);padding:.4em 0 .4em 1em;color:#fff}
+.is-light .pain-list li{color:var(--ink,#111);font-weight:500}
+#why .message-lead{margin-top:var(--sp-4)}
