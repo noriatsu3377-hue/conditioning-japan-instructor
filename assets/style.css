@@ -789,3 +789,6 @@ details.more .course-list{display:block;gap:0}
 .pain-list li{border-left:2px solid var(--gold);padding:.4em 0 .4em 1em;color:#fff}
 .is-light .pain-list li{color:var(--ink,#111);font-weight:500}
 #why .message-lead{margin-top:var(--sp-4)}
+
+/* 2026-12-08 FV：協会名を1行で */
+.hero-pro h1 .h1-brand{white-space:nowrap;font-size:clamp(1.45rem,7.2vw,3.5rem);letter-spacing:.02em}
