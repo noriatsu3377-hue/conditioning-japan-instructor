@@ -795,3 +795,11 @@ details.more .course-list{display:block;gap:0}
 /* 2026-12-08 期間限定価格 */
 .campaign-note{margin:.6em 0 1em;padding:.8em 1em;border:2px solid currentColor;border-radius:8px;line-height:1.6}
 .hero-campaign{display:inline-block;font-size:.85em;margin:.2em 0}
+/* 2026-12-08 キャンペーン価格を大きく */
+.price-was{opacity:.75;font-size:.95em}
+.price-was s{margin-left:.2em}
+.price-camp-label{display:inline-block;padding:.15em .6em;background:#b8975a;color:#111;font-weight:700;border-radius:4px;font-size:.85em;letter-spacing:.05em}
+.price-camp{font-size:2.4em;line-height:1.1;color:#d4b06a}
+.is-light .price-camp,.price-box .price-camp{color:#9a7a3c}
+.price-box .price-main .price-camp{font-size:1.5em}
+.hero-price strong.price-camp{font-size:2.6rem;line-height:1.1}
