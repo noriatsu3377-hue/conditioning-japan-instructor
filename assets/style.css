@@ -833,3 +833,12 @@ details.more .course-list{display:block;gap:0}
 /* 入会案内：含まれるもの */
 .value-list li::before{content:"✓";color:var(--gold);font-weight:700}
 .value-list li strong{font-weight:700}
+
+/* ===== 2026-12-08(2) 注釈を控えめに・価格の見せ方 ===== */
+.note-s{display:inline-block;font-size:.78em;opacity:.7;font-weight:400}
+.note-quiet,.note-quiet li{font-size:.78rem;opacity:.75}
+.final-cta .sub,.mid-cta .sub{font-size:.78rem;opacity:.8}
+.value-note{margin:var(--sp-3) 0;padding:1em 1.2em;border:1px solid var(--gold);background:rgba(183,154,91,.08);line-height:1.8;font-size:.92rem}
+.value-note strong{font-size:1.15em;color:#8a6d2e}
+.is-dark .value-note strong{color:var(--gold)}
+.about-list li .art-note{display:block;margin-top:.3em;font-size:.85rem;font-weight:400;opacity:.72;line-height:1.7}
