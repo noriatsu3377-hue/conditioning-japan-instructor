@@ -792,3 +792,6 @@ details.more .course-list{display:block;gap:0}
 
 /* 2026-12-08 FV：協会名を1行で */
 .hero-pro h1 .h1-brand{white-space:nowrap;font-size:clamp(1.45rem,7.2vw,3.5rem);letter-spacing:.02em}
+/* 2026-12-08 期間限定価格 */
+.campaign-note{margin:.6em 0 1em;padding:.8em 1em;border:2px solid currentColor;border-radius:8px;line-height:1.6}
+.hero-campaign{display:inline-block;font-size:.85em;margin:.2em 0}
