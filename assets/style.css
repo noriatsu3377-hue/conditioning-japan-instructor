@@ -803,3 +803,11 @@ details.more .course-list{display:block;gap:0}
 .is-light .price-camp,.price-box .price-camp{color:#9a7a3c}
 .price-box .price-main .price-camp{font-size:1.5em}
 .hero-price strong.price-camp{font-size:2.6rem;line-height:1.1}
+
+/* 12/23-30 キャンペーン切替（JSTの日付で自動） */
+.ph-camp{display:none!important}
+html[data-phase="camp"] .ph-camp{display:block!important}
+html[data-phase="camp"] span.ph-camp{display:inline!important}
+html[data-phase="camp"] .ph-normal{display:none!important}
+html[data-phase="post"] .ph-notice{display:none!important}
+.price-note{margin-top:.4em;font-weight:700}
